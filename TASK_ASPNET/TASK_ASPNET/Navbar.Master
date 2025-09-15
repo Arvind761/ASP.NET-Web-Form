@@ -1,0 +1,36 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Navbar.master.cs" Inherits="TASK_ASPNET.Navbar" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <header>
+                <asp:Menu ID="menuList" runat="server" Orientation="Horizontal">
+     <Items>
+         <asp:MenuItem  Text="College Type">
+             <asp:MenuItem Text="Inter" NavigateUrl="~/Inter.aspx" />
+             <asp:MenuItem Text="Degree" NavigateUrl="~/Degree.aspx" />
+             <asp:MenuItem Text="Engineering" NavigateUrl="~/Engineering.aspx" />
+         </asp:MenuItem>
+         <asp:MenuItem Text="Staff Type">
+             <asp:MenuItem Text="Faculty" NavigateUrl="~/Faculty.aspx" />
+             <asp:MenuItem Text="Non-Faculty" NavigateUrl="~/Non-Faculty.aspx" />
+         </asp:MenuItem>
+     </Items>
+ </asp:Menu>
+            </header>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+               
+
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

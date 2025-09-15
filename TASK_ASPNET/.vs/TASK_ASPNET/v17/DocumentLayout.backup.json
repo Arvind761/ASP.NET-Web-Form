@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|d:\\@2025\\nit\\aspnet\\task_aspnet\\task_aspnet\\checkbox.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|solutionrelative:task_aspnet\\checkbox.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|d:\\@2025\\nit\\aspnet\\task_aspnet\\task_aspnet\\checkbox.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|solutionrelative:task_aspnet\\checkbox.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|d:\\@2025\\nit\\aspnet\\task_aspnet\\task_aspnet\\studentrowcommand.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|solutionrelative:task_aspnet\\studentrowcommand.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|d:\\@2025\\nit\\aspnet\\task_aspnet\\task_aspnet\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AD30A6E9-65E9-428B-B78D-47B86C485F76}|TASK_ASPNET\\TASK_ASPNET.csproj|solutionrelative:task_aspnet\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRowCommand.aspx.cs",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\StudentRowCommand.aspx.cs",
+              "RelativeDocumentMoniker": "TASK_ASPNET\\StudentRowCommand.aspx.cs",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\StudentRowCommand.aspx.cs",
+              "RelativeToolTip": "TASK_ASPNET\\StudentRowCommand.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T14:37:30.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\Web.config",
+              "RelativeDocumentMoniker": "TASK_ASPNET\\Web.config",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\Web.config",
+              "RelativeToolTip": "TASK_ASPNET\\Web.config",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-12T10:14:18.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "checkbox.aspx.cs",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\checkbox.aspx.cs",
+              "RelativeDocumentMoniker": "TASK_ASPNET\\checkbox.aspx.cs",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\checkbox.aspx.cs",
+              "RelativeToolTip": "TASK_ASPNET\\checkbox.aspx.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAEAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:44:58.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "checkbox.aspx",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\checkbox.aspx",
+              "RelativeDocumentMoniker": "TASK_ASPNET\\checkbox.aspx",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\TASK_ASPNET\\TASK_ASPNET\\checkbox.aspx",
+              "RelativeToolTip": "TASK_ASPNET\\checkbox.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-12T09:44:29.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|d:\\@2025\\nit\\aspnet\\examvalidationado\\examvalidationado\\adowithvalidation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|solutionrelative:examvalidationado\\adowithvalidation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\examvalidationado\\adowithvalidation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|solutionrelative:examvalidationado\\adowithvalidation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\examvalidationado\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{08E0CACA-6913-4250-A890-820B6AC45681}|ExamValidationAdo\\ExamValidationAdo.csproj|solutionrelative:examvalidationado\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdoWithValidation.aspx.cs",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\AdoWithValidation.aspx.cs",
+              "RelativeDocumentMoniker": "ExamValidationAdo\\AdoWithValidation.aspx.cs",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\AdoWithValidation.aspx.cs",
+              "RelativeToolTip": "ExamValidationAdo\\AdoWithValidation.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAMwBwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:28:42.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdoWithValidation.aspx",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\AdoWithValidation.aspx",
+              "RelativeDocumentMoniker": "ExamValidationAdo\\AdoWithValidation.aspx",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\AdoWithValidation.aspx",
+              "RelativeToolTip": "ExamValidationAdo\\AdoWithValidation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-13T04:10:49.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\Web.config",
+              "RelativeDocumentMoniker": "ExamValidationAdo\\Web.config",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidationAdo\\ExamValidationAdo\\Web.config",
+              "RelativeToolTip": "ExamValidationAdo\\Web.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-13T04:09:05.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

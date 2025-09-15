@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|D:\\@2025\\Nit\\ASPNET\\ExamValidation\\examvalidation\\studentregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|solutionrelative:examvalidation\\studentregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|D:\\@2025\\Nit\\ASPNET\\ExamValidation\\examvalidation\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|solutionrelative:examvalidation\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|d:\\@2025\\nit\\aspnet\\examvalidation\\examvalidation\\studentregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCE4790B-1402-4EFD-AB50-DA6DDB214260}|ExamValidation\\ExamValidation.csproj|solutionrelative:examvalidation\\studentregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRegistration.aspx.cs",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\StudentRegistration.aspx.cs",
+              "RelativeDocumentMoniker": "ExamValidation\\StudentRegistration.aspx.cs",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\StudentRegistration.aspx.cs",
+              "RelativeToolTip": "ExamValidation\\StudentRegistration.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwB0AAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T05:02:37.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\Web.config",
+              "RelativeDocumentMoniker": "ExamValidation\\Web.config",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\Web.config",
+              "RelativeToolTip": "ExamValidation\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-06T04:47:09.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRegistration.aspx",
+              "DocumentMoniker": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\StudentRegistration.aspx",
+              "RelativeDocumentMoniker": "ExamValidation\\StudentRegistration.aspx",
+              "ToolTip": "D:\\@2025\\Nit\\ASPNET\\ExamValidation\\ExamValidation\\StudentRegistration.aspx",
+              "RelativeToolTip": "ExamValidation\\StudentRegistration.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-06T04:11:50.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
